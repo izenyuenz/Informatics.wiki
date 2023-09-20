@@ -1,1 +1,1 @@
-Welcome to the Informatics wiki!
+https://pypi.org/
